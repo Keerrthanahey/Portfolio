@@ -125,7 +125,7 @@ export default function Home() {
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? <X /> : <Menu />}</button>
         <nav className={menuOpen ? "nav-links open" : "nav-links"}>
           {nav.map(([label, href]) => <a key={href} href={href} onClick={closeMenu}>{label}</a>)}
-          <a className="nav-resume" href="mailto:ntkeerrthana148b@gmail.com?subject=Portfolio%20and%20Resume%20Request">Let’s connect <ArrowUpRight size={14} /></a>
+          <a className="nav-resume" href="/resume">Download resume <ArrowUpRight size={14} /></a>
         </nav>
       </header>
 
@@ -175,6 +175,7 @@ export default function Home() {
           {projects.map((project, i) => (
             <motion.article className={`project-row ${project.tone}`} key={project.number} variants={reveal} initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.18 }}>
               <div className="project-number">{project.number}<span> / 08</span></div>
+              <div className="project-art"><img src={`/projects/${project.number}.svg`} alt={`${project.title} engineering illustration`} loading="lazy" /></div>
               <div className="project-main">
                 <span className="project-category">{project.category}</span>
                 <h3>{project.title}</h3>
@@ -267,6 +268,7 @@ export default function Home() {
         <SectionLabel number="08">HAVE A GOOD PROBLEM?</SectionLabel>
         <h2>Let’s make<br /><em>something matter.</em></h2>
         <p>Open to research conversations, engineering projects, collaborations and opportunities to learn.</p>
+        <a className="contact-email" href="/resume">Download my resume <ArrowDown /> </a>
         <a className="contact-email" href="mailto:ntkeerrthana148b@gmail.com">ntkeerrthana148b@gmail.com <ArrowUpRight /></a>
         <div className="contact-bottom">
           <a className="brand footer-brand" href="#home"><span className="brand-mark">K<span>.</span></span><span>KEERTHANA N T<small>ENGINEERING · TECHNOLOGY</small></span></a>
