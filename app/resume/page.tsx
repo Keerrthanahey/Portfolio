@@ -1,12 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { ArrowLeft, Download } from "lucide-react";
 
 export default function ResumePage() {
   return (
     <main className="resume-shell">
       <div className="resume-actions">
-        <a href="/"><ArrowLeft size={16} /> Back to portfolio</a>
+        <Link href="/"><ArrowLeft size={16} /> Back to portfolio</Link>
         <button onClick={() => window.print()}><Download size={16} /> Save as PDF</button>
       </div>
       <article className="resume-paper">
@@ -18,7 +19,7 @@ export default function ResumePage() {
           </div>
           <div className="resume-contact">
             <a href="mailto:ntkeerrthana148b@gmail.com">ntkeerrthana148b@gmail.com</a>
-            <a href="https://www.linkedin.com/in/n-tkeerrthana30a819316/">LinkedIn / n-tkeerrthana30a819316</a>
+            <a href="https://www.linkedin.com/in/n-t-keerrthana30a819316/">LinkedIn / n-t-keerrthana30a819316</a>
             <a href="https://github.com/Keerrthanahey">github.com/Keerrthanahey</a>
             <span>Chennai, India</span>
           </div>
